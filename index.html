@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MarkMirror ResultRadar — exam result lookup and academic analytics dashboard">
+<title>MarkMirror | ResultRadar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">M</span><span><b>MarkMirror</b><small>RESULTRADAR</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="nav-list">
+      <button class="nav-item active" data-page="overview"><span>◫</span> Overview</button>
+      <button class="nav-item" data-page="results"><span>▤</span> Result lookup</button>
+      <button class="nav-item" data-page="analytics"><span>▥</span> Batch analytics</button>
+      <button class="nav-item" data-page="leaderboard"><span>♜</span> Leaderboard</button>
+      <button class="nav-item" data-page="tools"><span>⌘</span> Student tools</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✦</div><b>Need a hand?</b><p>Explore the demo data and discover your academic insights.</p><button onclick="showToast('You are viewing the interactive demo workspace.')">Quick guide <span>↗</span></button></div><div class="profile"><div class="avatar">AD</div><div><b>Admin Dashboard</b><small>Academic workspace</small></div><span class="dots">•••</span></div></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbName">Overview</b></div><div class="top-actions"><span class="live-dot">●</span><span class="semester-tag">2025–26 · Semester 1</span><button class="icon-btn" title="Notifications" onclick="showToast('You are all caught up!')">♧</button></div></header>
+    <section class="page active" id="page-overview">
+      <div class="page-heading"><div><div class="eyebrow">ACADEMIC INTELLIGENCE</div><h1>Good afternoon, Admin <span class="wave">✦</span></h1><p>Here’s what’s happening across your academic ecosystem.</p></div><button class="primary-btn" onclick="navigate('results')">＋ Find a result</button></div>
+      <div class="stat-grid">
+        <article class="stat-card"><div class="stat-top"><span>Total students</span><span class="stat-icon indigo">♙</span></div><div class="stat-value" id="totalStudents">120</div><div class="stat-foot"><span class="positive">↗ 8.2%</span> vs previous batch</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Overall pass rate</span><span class="stat-icon mint">✓</span></div><div class="stat-value" id="overallPass">84.6%</div><div class="stat-foot"><span class="positive">↗ 2.4%</span> vs previous semester</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Average CGPA</span><span class="stat-icon amber">◎</span></div><div class="stat-value" id="averageCgpa">7.82</div><div class="stat-foot"><span class="positive">↗ 0.3</span> cohort improvement</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Subjects evaluated</span><span class="stat-icon rose">▤</span></div><div class="stat-value">06</div><div class="stat-foot"><span class="muted">Across 6 departments</span></div></article>
+      </div>
+      <div class="content-grid overview-grid">
+        <article class="panel chart-panel"><div class="panel-head"><div><h3>Academic performance</h3><p>CGPA distribution across the current cohort</p></div><span class="soft-chip">All departments</span></div><div class="chart-wrap"><canvas id="overviewCgpa"></canvas></div><div class="chart-legend"><span><i class="legend-dot purple"></i> Student count</span><span class="legend-note">Based on demo dataset</span></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>Department snapshot</h3><p>Average SGPA by branch</p></div><button class="text-btn" onclick="navigate('analytics')">View all ↗</button></div><div id="deptSnapshot" class="dept-list"></div></article>
+      </div>
+      <div class="content-grid lower-grid"><article class="panel"><div class="panel-head"><div><h3>Subject pass rates</h3><p>Performance across evaluated subjects</p></div><span class="soft-chip">Current semester</span></div><div class="chart-wrap small-chart"><canvas id="overviewPass"></canvas></div></article><article class="panel topper-panel"><div class="panel-head"><div><h3>Top performers</h3><p>Leading students this semester</p></div><button class="text-btn" onclick="navigate('leaderboard')">Leaderboard ↗</button></div><div id="miniToppers"></div></article></div>
+      <div class="footer-note">MarkMirror <span>•</span> Demo analytics use generated sample records. Verify official results with your institution.</div>
+    </section>
+    <section class="page" id="page-results">
+      <div class="page-heading"><div><div class="eyebrow">STUDENT SERVICES</div><h1>Result lookup</h1><p>Enter a hall ticket number to view a detailed semester marksheet.</p></div><span class="secure-label">◈ Secure result portal</span></div>
+      <article class="panel search-panel"><div class="search-symbol">⌕</div><div class="search-copy"><h3>Find your marksheet</h3><p>Search using your university hall ticket number.</p></div><form id="lookupForm" class="lookup-form"><input id="hallTicket" type="text" placeholder="e.g. 22CSE104" autocomplete="off" aria-label="Hall ticket number"><button class="primary-btn" type="submit">Search result <span>→</span></button></form><div class="demo-hint">Try the demo hall ticket: <button type="button" id="demoTicket">22CSE104</button></div></article>
+      <div id="resultArea" class="result-area"><div class="empty-state"><div class="empty-art">▤</div><h3>Your marksheet will appear here</h3><p>Search for a hall ticket number to see subject grades, credits, SGPA and CGPA.</p></div></div>
+    </section>
+    <section class="page" id="page-analytics">
+      <div class="page-heading"><div><div class="eyebrow">COHORT INSIGHTS</div><h1>Batch analytics</h1><p>Understand academic outcomes with a real-time view of cohort performance.</p></div><select id="branchFilter" class="select-control"><option value="ALL">All departments</option><option>CSE</option><option>ECE</option><option>EEE</option><option>IT</option><option>MECH</option><option>CIVIL</option></select></div>
+      <div class="stat-grid compact-stats"><article class="stat-card"><div class="stat-top"><span>Students in view</span><span class="stat-icon indigo">♙</span></div><div class="stat-value" id="anaCount">120</div></article><article class="stat-card"><div class="stat-top"><span>Pass percentage</span><span class="stat-icon mint">✓</span></div><div class="stat-value" id="anaPass">84.6%</div></article><article class="stat-card"><div class="stat-top"><span>Mean SGPA</span><span class="stat-icon amber">◎</span></div><div class="stat-value" id="anaSgpa">7.82</div></article><article class="stat-card"><div class="stat-top"><span>Distinction (≥ 8.5)</span><span class="stat-icon rose">✧</span></div><div class="stat-value" id="anaDist">—</div></article></div>
+      <div class="content-grid analytics-grid"><article class="panel"><div class="panel-head"><div><h3>Subject-wise pass rate</h3><p>Percentage of students who passed each subject</p></div></div><div class="chart-wrap"><canvas id="subjectChart"></canvas></div></article><article class="panel"><div class="panel-head"><div><h3>CGPA distribution</h3><p>Student count across CGPA ranges</p></div></div><div class="chart-wrap"><canvas id="cgpaChart"></canvas></div></article></div>
+      <article class="panel difficulty-panel"><div class="panel-head"><div><h3>Subject difficulty index</h3><p>Higher score indicates a higher historical failure rate.</p></div><span class="soft-chip">Failure-rate based</span></div><div id="difficultyList" class="difficulty-list"></div></article>
+    </section>
+    <section class="page" id="page-leaderboard">
+      <div class="page-heading"><div><div class="eyebrow">RECOGNISING EXCELLENCE</div><h1>Department leaderboard</h1><p>Celebrating the top academic achievers by branch.</p></div><select id="leaderFilter" class="select-control"><option value="ALL">All departments</option><option>CSE</option><option>ECE</option><option>EEE</option><option>IT</option><option>MECH</option><option>CIVIL</option></select></div>
+      <article class="panel leaderboard-panel"><div class="panel-head"><div><h3>Top 10 achievers</h3><p>Ranked by SGPA, with credits completed as a secondary metric</p></div><span class="soft-chip">Semester 1 · 2025–26</span></div><div class="table-scroll"><table><thead><tr><th>RANK</th><th>STUDENT</th><th>HALL TICKET</th><th>DEPARTMENT</th><th>CREDITS</th><th>SGPA</th><th>GRADE</th></tr></thead><tbody id="leaderRows"></tbody></table></div></article>
+    </section>
+    <section class="page" id="page-tools">
+      <div class="page-heading"><div><div class="eyebrow">USEFUL UTILITIES</div><h1>Student tools</h1><p>Plan ahead and track your academic progress.</p></div></div>
+      <div class="content-grid tools-grid"><article class="panel tool-card"><div class="tool-icon">₹</div><h3>Re-evaluation fee estimator</h3><p>Select subjects you want to submit for re-evaluation and estimate the fee.</p><div id="reevalSubjects" class="check-list"></div><div class="fee-total"><span>Estimated total</span><b id="feeTotal">₹0</b></div><small class="fine-print">Demo rate: ₹300 per subject. Confirm the official fee with your examination cell.</small></article><article class="panel tool-card"><div class="tool-icon">↗</div><h3>Semester trend tracker</h3><p>View the sample student's SGPA journey across completed semesters.</p><div class="trend-lookup"><input id="trendTicket" value="22CSE104" aria-label="Hall ticket for trend"><button class="secondary-btn" id="loadTrend">Load trend</button></div><div class="chart-wrap trend-chart"><canvas id="trendChart"></canvas></div><div id="trendSummary" class="trend-summary">Showing demo student 22CSE104</div></article></div>
+      <article class="panel compare-panel"><div class="panel-head"><div><h3>Batch comparison</h3><p>Compare average CGPA and pass rate across graduating batches.</p></div></div><div class="compare-controls"><label>First batch<select id="batchA" class="select-control"><option>2024</option><option selected>2025</option><option>2026</option></select></label><label>Second batch<select id="batchB" class="select-control"><option selected>2024</option><option>2025</option><option>2026</option></select></label><button class="primary-btn" id="compareBtn">Compare batches</button></div><div id="comparisonResult" class="comparison-result"><p>Select two batches and compare their cohort metrics.</p></div></article>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

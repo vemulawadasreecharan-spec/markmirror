@@ -1,0 +1,60 @@
+================================================================================
+          WATER USAGE CALCULATOR - FORMAL COMPLIANCE AUDIT LOG
+          Domain: Environment & Sustainability | Project #44
+================================================================================
+AUDIT RUN TIMESTAMP : 2026-11-23 19:30:37 UTC
+RECORDS AUDITED     : 40
+HOUSEHOLDS MONITORED: 40
+POPULATION COVERAGE : 120 individuals
+TOTAL DAILY VOLUME  : 27,765.8 L (27.766 m3)
+MEAN PER CAPITA     : 214.1 L/capita/day
+CRITICAL BREACHES   : 10
+TOTAL SYSTEM FLAGS  : 40
+--------------------------------------------------------------------------------
+RECORD-BY-RECORD DETAILED AUDIT TRAIL:
+--------------------------------------------------------------------------------
+RECORD ID              | DATE       | HOUSEHOLD NAME           | POP | DAILY (L) | L/CAPITA | TIER            | FLAGS
+-------------------------------------------------------------------------------------------------------------------
+WREC-202611-001        | 2026-10-15 | EcoStudio Apartment 101  | 1   |      82.2 |     82.2 | Efficient       | OK
+WREC-202611-002        | 2026-10-16 | Greenwood Residence      | 3   |     346.1 |    115.4 | Efficient       | OK
+WREC-202611-003        | 2026-10-17 | Oakridge Villa #4        | 4   |     922.2 |    230.6 | High            | THRESHOLD WARNING: High per-capita usage (230.6 L/capita/day > 200.0 L benchmark).; ANOMALY: Faucet runtime (25.5 min/day) exceeds standard household patterns.
+WREC-202611-004        | 2026-10-18 | Meadowlands Manor        | 4   |    2050.6 |    512.7 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (512.7 L/capita/day > 300.0 L benchmark).; THRESHOLD WARNING: Outdoor irrigation (475.0 L/day) exceeds 350 L guideline.; ANOMALY: Faucet runtime (36.5 min/day) exceeds standard household patterns.
+WREC-202611-005        | 2026-10-19 | Benchmark Point House A  | 2   |     229.0 |    114.5 | Efficient       | OK
+WREC-202611-006        | 2026-10-20 | Benchmark Point House B  | 3   |     633.6 |    211.2 | High            | THRESHOLD WARNING: High per-capita usage (211.2 L/capita/day > 200.0 L benchmark).
+WREC-202611-007        | 2026-10-21 | Sunset Terrace #12       | 2   |     615.0 |    307.5 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (307.5 L/capita/day > 300.0 L benchmark).; ANOMALY: Faucet runtime (50.5 min/day) exceeds standard household patterns.
+WREC-202611-008        | 2026-10-22 | Lotus Heritage Home      | 5   |     664.6 |    132.9 | Moderate        | OK
+WREC-202611-009        | 2026-10-23 | Chopra Heights #109      | 1   |      88.2 |     88.2 | Efficient       | OK
+WREC-202611-010        | 2026-10-24 | Mukherjee House #110     | 3   |     337.1 |    112.4 | Efficient       | OK
+WREC-202611-011        | 2026-10-25 | Iyer Apartments #111     | 4   |     903.2 |    225.8 | High            | THRESHOLD WARNING: High per-capita usage (225.8 L/capita/day > 200.0 L benchmark).; ANOMALY: Faucet runtime (25.5 min/day) exceeds standard household patterns.
+WREC-202611-012        | 2026-10-26 | Kapoor Home #112         | 4   |    2110.6 |    527.7 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (527.7 L/capita/day > 300.0 L benchmark).; THRESHOLD WARNING: Outdoor irrigation (475.0 L/day) exceeds 350 L guideline.; ANOMALY: Faucet runtime (36.5 min/day) exceeds standard household patterns.
+WREC-202611-013        | 2026-10-27 | Nair Bungalow #113       | 2   |     223.0 |    111.5 | Efficient       | OK
+WREC-202611-014        | 2026-10-28 | Singh Estate #114        | 3   |     619.3 |    206.4 | High            | THRESHOLD WARNING: High per-capita usage (206.4 L/capita/day > 200.0 L benchmark).
+WREC-202611-015        | 2026-10-29 | Joshi Quarters #115      | 2   |     634.0 |    317.0 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (317.0 L/capita/day > 300.0 L benchmark).; ANOMALY: Faucet runtime (50.5 min/day) exceeds standard household patterns.
+WREC-202611-016        | 2026-10-30 | Rao Residency #116       | 5   |     649.6 |    129.9 | Moderate        | OK
+WREC-202611-017        | 2026-10-31 | Roy Homestead #117       | 1   |      85.2 |     85.2 | Efficient       | OK
+WREC-202611-018        | 2026-11-01 | Fernandes Villa #118     | 3   |     355.1 |    118.4 | Efficient       | OK
+WREC-202611-019        | 2026-11-02 | Das Family #119          | 4   |     884.2 |    221.1 | High            | THRESHOLD WARNING: High per-capita usage (221.1 L/capita/day > 200.0 L benchmark).; ANOMALY: Faucet runtime (25.5 min/day) exceeds standard household patterns.
+WREC-202611-020        | 2026-11-03 | Kulkarni Manor #120      | 4   |    2080.6 |    520.2 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (520.2 L/capita/day > 300.0 L benchmark).; THRESHOLD WARNING: Outdoor irrigation (475.0 L/day) exceeds 350 L guideline.; ANOMALY: Faucet runtime (36.5 min/day) exceeds standard household patterns.
+WREC-202611-021        | 2026-11-04 | Banerjee Living #121     | 2   |     235.0 |    117.5 | Efficient       | OK
+WREC-202611-022        | 2026-11-05 | Bhatia Court #122        | 3   |     605.1 |    201.7 | High            | THRESHOLD WARNING: High per-capita usage (201.7 L/capita/day > 200.0 L benchmark).
+WREC-202611-023        | 2026-11-06 | Saxena Suite #123        | 2   |     624.5 |    312.2 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (312.2 L/capita/day > 300.0 L benchmark).; ANOMALY: Faucet runtime (50.5 min/day) exceeds standard household patterns.
+WREC-202611-024        | 2026-11-07 | Mehta Living #124        | 5   |     679.6 |    135.9 | Moderate        | OK
+WREC-202611-025        | 2026-11-08 | Chatterjee Home #125     | 1   |      82.2 |     82.2 | Efficient       | OK
+WREC-202611-026        | 2026-11-09 | Agarwal Park #126        | 3   |     346.1 |    115.4 | Efficient       | OK
+WREC-202611-027        | 2026-11-10 | Pillai Residence #127    | 4   |     922.2 |    230.6 | High            | THRESHOLD WARNING: High per-capita usage (230.6 L/capita/day > 200.0 L benchmark).; ANOMALY: Faucet runtime (25.5 min/day) exceeds standard household patterns.
+WREC-202611-028        | 2026-11-11 | Albuquerque Villa #128   | 4   |    2050.6 |    512.7 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (512.7 L/capita/day > 300.0 L benchmark).; THRESHOLD WARNING: Outdoor irrigation (475.0 L/day) exceeds 350 L guideline.; ANOMALY: Faucet runtime (36.5 min/day) exceeds standard household patterns.
+WREC-202611-029        | 2026-11-12 | D'Souza Home #129        | 2   |     229.0 |    114.5 | Efficient       | OK
+WREC-202611-030        | 2026-11-13 | Khan Manzil #130         | 3   |     633.6 |    211.2 | High            | THRESHOLD WARNING: High per-capita usage (211.2 L/capita/day > 200.0 L benchmark).
+WREC-202611-031        | 2026-11-14 | Malhotra Place #131      | 2   |     615.0 |    307.5 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (307.5 L/capita/day > 300.0 L benchmark).; ANOMALY: Faucet runtime (50.5 min/day) exceeds standard household patterns.
+WREC-202611-032        | 2026-11-15 | Sengupta Flat #132       | 5   |     664.6 |    132.9 | Moderate        | OK
+WREC-202611-033        | 2026-11-16 | Sharma House #133        | 1   |      88.2 |     88.2 | Efficient       | OK
+WREC-202611-034        | 2026-11-17 | Patel Residence #134     | 3   |     337.1 |    112.4 | Efficient       | OK
+WREC-202611-035        | 2026-11-18 | Verma Villa #135         | 4   |     903.2 |    225.8 | High            | THRESHOLD WARNING: High per-capita usage (225.8 L/capita/day > 200.0 L benchmark).; ANOMALY: Faucet runtime (25.5 min/day) exceeds standard household patterns.
+WREC-202611-036        | 2026-11-19 | Gupta Cottage #136       | 4   |    2110.6 |    527.7 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (527.7 L/capita/day > 300.0 L benchmark).; THRESHOLD WARNING: Outdoor irrigation (475.0 L/day) exceeds 350 L guideline.; ANOMALY: Faucet runtime (36.5 min/day) exceeds standard household patterns.
+WREC-202611-037        | 2026-11-20 | Menon Flat #137          | 2   |     223.0 |    111.5 | Efficient       | OK
+WREC-202611-038        | 2026-11-21 | Reddy Gardens #138       | 3   |     619.3 |    206.4 | High            | THRESHOLD WARNING: High per-capita usage (206.4 L/capita/day > 200.0 L benchmark).
+WREC-202611-039        | 2026-11-22 | Deshmukh Enclave #139    | 2   |     634.0 |    317.0 | Critical Breach | CRITICAL LIMIT BREACH: Extreme per-capita usage (317.0 L/capita/day > 300.0 L benchmark).; ANOMALY: Faucet runtime (50.5 min/day) exceeds standard household patterns.
+WREC-202611-040        | 2026-11-23 | Bose Haven #140          | 5   |     649.6 |    129.9 | Moderate        | OK
+-------------------------------------------------------------------------------------------------------------------
+END OF AUDIT LOG - ALL CALCULATIONS VERIFIED AGAINST WHO & EPA BENCHMARKS.
+================================================================================

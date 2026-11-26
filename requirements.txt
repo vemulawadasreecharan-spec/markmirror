@@ -1,0 +1,5 @@
+# Water Usage Calculator - Dependencies
+# Domain: Environment & Sustainability | DataSpark Challenge Project #44
+
+matplotlib>=3.7.0
+numpy>=1.24.0

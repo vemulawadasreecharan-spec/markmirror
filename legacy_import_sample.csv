@@ -1,0 +1,9 @@
+Date,Household Name,Members,Postal_Code,Showers,Shower_Duration,Shower_Type,Flushes,Toilet_Type,Tap_Minutes,Aerator,Dish_Method,Dish_Cycles,Laundry_Loads,Washer_Type,Garden_Minutes,Irrigation_Type,Car_Washes,Cooking_Liters,Notes
+2026-11-01,Pinnacle Apartments #301,2,560001,2,7.5,low_flow,8,dual_flush,10.0,TRUE,dishwasher,1.0,2.0,front_load,0.0,none,0.0,8.0,Clean baseline entry
+2026-11-02,Silver Birch Estate,4,560045,4,9.0,standard,16,standard,20.0,FALSE,handwash,2.0,4.0,top_load,15.0,hose,1.0,15.0,Suburban lawn watering
+2026-11-03,Faulty Sensor Unit A,3,560020,3,-5.0,standard,12,standard,15.0,FALSE,handwash,1.0,3.0,top_load,0.0,none,0.0,12.0,Test negative duration
+2026-11-04,Faulty Sensor Unit B,Four,560020,4,8.0,standard,14,dual_flush,12.0,TRUE,dishwasher,1.0,3.0,front_load,0.0,none,0.0,12.0,Test string members
+05/11/2026,Faulty Sensor Unit C,2,560020,2,8.0,standard,8,standard,10.0,FALSE,dishwasher,1.0,2.0,front_load,0.0,none,0.0,8.0,Test bad date
+2026-11-06,Harmony Habitat #5B,3,560085,3,6.5,low_flow,12,dual_flush,14.0,TRUE,dishwasher,1.0,3.0,high_efficiency,5.0,drip,0.0,12.0,Efficient unit
+2026-11-07,Faulty Sensor Unit D,2,560020,999,8.0,standard,8,standard,10.0,FALSE,handwash,1.0,2.0,top_load,0.0,none,0.0,8.0,Test extreme boundary
+2026-11-08,Crestview Bungalow,5,560092,5,8.0,standard,20,dual_flush,22.0,TRUE,dishwasher,2.0,5.0,front_load,10.0,drip,0.5,18.0,Large family
